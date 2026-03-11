@@ -1,0 +1,177 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use App\Models\OperatorCode;
+
+class OperatorCodeSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        $data = [
+            ['operator_name' => 'Airtel', 'operator_code' => 'A', 'service' => 'Mobile'],
+            ['operator_name' => 'Vodafone', 'operator_code' => 'V', 'service' => 'Mobile'],
+            ['operator_name' => 'BSNL - TOPUP', 'operator_code' => 'BT', 'service' => 'Mobile'],
+            ['operator_name' => 'RELIANCE - JIO', 'operator_code' => 'RC', 'service' => 'Mobile'],
+            ['operator_name' => 'Idea', 'operator_code' => 'I', 'service' => 'Mobile'],
+            ['operator_name' => 'BSNL - STV', 'operator_code' => 'BR', 'service' => 'Mobile'],
+
+            ['operator_name' => 'Airtel Digital DTH TV', 'operator_code' => 'ATV', 'service' => 'DTH'],
+            ['operator_name' => 'SUNDIRECT DTH TV', 'operator_code' => 'STV', 'service' => 'DTH'],
+            ['operator_name' => 'TATASKY DTH TV', 'operator_code' => 'TTV', 'service' => 'DTH'],
+            ['operator_name' => 'VIDEOCON DTH TV', 'operator_code' => 'VTV', 'service' => 'DTH'],
+            ['operator_name' => 'DISH TV', 'operator_code' => 'DTV', 'service' => 'DTH'],
+
+            ['operator_name' => 'Airtel Postpaid', 'operator_code' => 'PAT', 'service' => 'PostPaid'],
+            ['operator_name' => 'Idea Postpaid', 'operator_code' => 'IP', 'service' => 'PostPaid'],
+            ['operator_name' => 'Vodafone Postpaid', 'operator_code' => 'VP', 'service' => 'PostPaid'],
+            ['operator_name' => 'Tata Docomo Postpaid', 'operator_code' => 'DP', 'service' => 'PostPaid'],
+            ['operator_name' => 'BSNL Postpaid', 'operator_code' => 'BP', 'service' => 'PostPaid'],
+            ['operator_name' => 'Bsnl Landline', 'operator_code' => 'LBS', 'service' => 'PostPaid'],
+            ['operator_name' => 'MTNL Delhi Landline', 'operator_code' => 'LMT', 'service' => 'PostPaid'],
+            ['operator_name' => 'Airtel Landline', 'operator_code' => 'LAT', 'service' => 'PostPaid'],
+            ['operator_name' => 'JIO POSTPAID', 'operator_code' => 'JPP', 'service' => 'PostPaid'],
+
+            ['operator_name' => 'North Bihar Electricity', 'operator_code' => 'NBE', 'service' => 'Electricity'],
+            ['operator_name' => 'JBVNL - JHARKHAND', 'operator_code' => 'JBVNL', 'service' => 'Electricity'],
+            ['operator_name' => 'Assam Power Distribution Company Ltd (RAPDR)', 'operator_code' => 'APDCLR', 'service' => 'Electricity'],
+            ['operator_name' => 'Mangalore Electricity Supply Co. Ltd (MESCOM) - RAPDR', 'operator_code' => 'MESCOMR', 'service' => 'Electricity'],
+            ['operator_name' => 'APDCL (Non-RAPDR) - ASSAM', 'operator_code' => 'APDCLN', 'service' => 'Electricity'],
+            ['operator_name' => 'Mangalore Electricity Supply Co. Ltd (Non) - RAPDR', 'operator_code' => 'MESCOMNR', 'service' => 'Electricity'],
+            ['operator_name' => 'BSES Rajdhani Power Limited - Delhi', 'operator_code' => 'BSES', 'service' => 'Electricity'],
+            ['operator_name' => 'BSES Yamuna Power Limited - Delhi', 'operator_code' => 'BSESY', 'service' => 'Electricity'],
+            ['operator_name' => 'Tata Power Delhi Limited - Delhi', 'operator_code' => 'TPD', 'service' => 'Electricity'],
+            ['operator_name' => 'Tata Power - MUMBAI', 'operator_code' => 'TPDM', 'service' => 'Electricity'],
+            ['operator_name' => 'Hubli Electricity Supply Company Ltd. (HESCOM)', 'operator_code' => 'HESCOM', 'service' => 'Electricity'],
+            ['operator_name' => 'South Bihar Electricity', 'operator_code' => 'SBE', 'service' => 'Electricity'],
+            ['operator_name' => 'BEST Mumbai', 'operator_code' => 'BEST', 'service' => 'Electricity'],
+            ['operator_name' => 'Ajmer Vidyut Vitran Nigam - RAJASTHAN', 'operator_code' => 'AJV', 'service' => 'Electricity'],
+            ['operator_name' => 'Bangalore Electricity Supply Company', 'operator_code' => 'BESCOM', 'service' => 'Electricity'],
+            ['operator_name' => 'CESC - WEST BENGAL', 'operator_code' => 'CESC', 'service' => 'Electricity'],
+            ['operator_name' => 'Jaipur Vidyut Vitran Nigam - RAJASTHAN', 'operator_code' => 'JVV', 'service' => 'Electricity'],
+            ['operator_name' => 'Jodhpur Vidyut Vitran Nigam - RAJASTHAN', 'operator_code' => 'JDVV', 'service' => 'Electricity'],
+            ['operator_name' => 'MP Madhya Kshetra Vidyut Vitaran - Urban', 'operator_code' => 'MKV', 'service' => 'Electricity'],
+            ['operator_name' => 'MSEDC - MAHARASHTRA', 'operator_code' => 'MSEDC', 'service' => 'Electricity'],
+            ['operator_name' => 'Noida Power - NOIDA', 'operator_code' => 'NP', 'service' => 'Electricity'],
+            ['operator_name' => 'Paschim Kshetra Vitaran - MADHYA PRADESH', 'operator_code' => 'PKV', 'service' => 'Electricity'],
+            ['operator_name' => 'Southern Power - ANDHRA PRADESH', 'operator_code' => 'SPA', 'service' => 'Electricity'],
+            ['operator_name' => 'Southern Power - TELANGANA', 'operator_code' => 'SPT', 'service' => 'Electricity'],
+            ['operator_name' => 'Torrent Power Agra', 'operator_code' => 'TRP', 'service' => 'Electricity'],
+            ['operator_name' => 'Central Power Distribution Company of Andhra Pradesh Ltd', 'operator_code' => 'APCPDCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Department of Power Arunachal Pradesh', 'operator_code' => 'ARPDOP', 'service' => 'Electricity'],
+            ['operator_name' => 'Western Electricity Supply Co. of Odisha Ltd', 'operator_code' => 'WESCO', 'service' => 'Electricity'],
+            ['operator_name' => 'Paschim Gujarat Vij Company Ltd', 'operator_code' => 'PGVCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Bharatpur Electricity Services Ltd', 'operator_code' => 'BHES', 'service' => 'Electricity'],
+            ['operator_name' => 'Muzaffarpur Vidyut Vitran', 'operator_code' => 'MVV', 'service' => 'Electricity'],
+            ['operator_name' => 'Madhya Gujarat Vij Company Ltd', 'operator_code' => 'MGVCL', 'service' => 'Electricity'],
+            ['operator_name' => 'MEPDCL - MEGHALAYA', 'operator_code' => 'MEPDCL', 'service' => 'Electricity'],
+            ['operator_name' => 'KEDL - KOTA', 'operator_code' => 'KEDL', 'service' => 'Electricity'],
+            ['operator_name' => 'Dakshin Gujarat Vij Company Ltd', 'operator_code' => 'DGVCL', 'service' => 'Electricity'],
+            ['operator_name' => 'WBSEDCL - WEST BENGAL', 'operator_code' => 'WBSEDCL', 'service' => 'Electricity'],
+            ['operator_name' => 'SNDL Power - NAGPUR', 'operator_code' => 'SNDL', 'service' => 'Electricity'],
+            ['operator_name' => 'Bikaner Electricity Supply Limited', 'operator_code' => 'BESL', 'service' => 'Electricity'],
+            ['operator_name' => 'India Power - WEST BENGAL', 'operator_code' => 'IPWB', 'service' => 'Electricity'],
+            ['operator_name' => 'Brihan Mumbai Electric Supply & Transport Undertaking', 'operator_code' => 'BMESTU', 'service' => 'Electricity'],
+            ['operator_name' => 'APEPDCL - ANDHRA PRADESH', 'operator_code' => 'APEPDCL', 'service' => 'Electricity'],
+            ['operator_name' => 'TNEB - TAMIL NADU', 'operator_code' => 'TNEB', 'service' => 'Electricity'],
+            ['operator_name' => 'UPPCL (URBAN) - UTTAR PRADESH', 'operator_code' => 'UPPCLU', 'service' => 'Electricity'],
+            ['operator_name' => 'Uttar Pradesh Power Corporation Limited (Rural)', 'operator_code' => 'UPPCLR', 'service' => 'Electricity'],
+            ['operator_name' => 'Dakshin Haryana Bijli Vitran Nigam', 'operator_code' => 'DHBVN', 'service' => 'Electricity'],
+            ['operator_name' => 'TSNPDCL Telangana Northern Power', 'operator_code' => 'TSNPDCL', 'service' => 'Electricity'],
+            ['operator_name' => 'DNH Power Distribution Company Limited', 'operator_code' => 'DDCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Gulbarga Electricity Supply Company Limited', 'operator_code' => 'GESCL', 'service' => 'Electricity'],
+            ['operator_name' => 'India Power Corporation Limited', 'operator_code' => 'IPCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Jamshedpur Utilities and Services Company Limited', 'operator_code' => 'JUSCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Chhattisgarh State Power Distribution Company Ltd.', 'operator_code' => 'CSPDCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Goa Electricity', 'operator_code' => 'GOAELC', 'service' => 'Electricity'],
+            ['operator_name' => 'Uttar Gujarat Vij Company Ltd', 'operator_code' => 'UGVCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Torrent Power Surat', 'operator_code' => 'TORRENTSUR', 'service' => 'Electricity'],
+            ['operator_name' => 'Torrent Power Ahmedabad', 'operator_code' => 'TORRENTAHM', 'service' => 'Electricity'],
+            ['operator_name' => 'Gift Power Company Limited', 'operator_code' => 'GPCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Himachal Pradesh State Electricity Board Ltd', 'operator_code' => 'HPSEBL', 'service' => 'Electricity'],
+            ['operator_name' => 'Jammu & Kashmir Power Development Department', 'operator_code' => 'JKPDD', 'service' => 'Electricity'],
+            ['operator_name' => 'Chamundeshwari Electricity Supply Corporation Ltd (CESCOM)', 'operator_code' => 'CESCOM', 'service' => 'Electricity'],
+            ['operator_name' => 'North Delhi Power Limited', 'operator_code' => 'NDPL', 'service' => 'Electricity'],
+            ['operator_name' => 'Municipal Corporation of Gurugram', 'operator_code' => 'MCG', 'service' => 'Electricity'],
+            ['operator_name' => 'Punjab State Power Corporation Limited', 'operator_code' => 'PSPCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Tripura State Electricity Corporation Ltd', 'operator_code' => 'TSECL', 'service' => 'Electricity'],
+            ['operator_name' => 'Uttar Haryana Bijli Vitran Nigam', 'operator_code' => 'UHBV', 'service' => 'Electricity'],
+            ['operator_name' => 'Uttarakhand Power Corporation Limited', 'operator_code' => 'UKPCL', 'service' => 'Electricity'],
+            ['operator_name' => 'Kerala State Electricity Board Ltd.', 'operator_code' => 'KSEB', 'service' => 'Electricity'],
+            ['operator_name' => 'Kannan Devan Hills Power', 'operator_code' => 'KDHPCPL', 'service' => 'Electricity'],
+            ['operator_name' => 'Lakshadweep Electricity Department', 'operator_code' => 'LED', 'service' => 'Electricity'],
+            ['operator_name' => 'Reliance Energy', 'operator_code' => 'RELIANCE', 'service' => 'Electricity'],
+            ['operator_name' => 'Torrent Power SHIL', 'operator_code' => 'TORRENTSHI', 'service' => 'Electricity'],
+            ['operator_name' => 'Torrent Power Bhiwandi', 'operator_code' => 'TORRENTBHI', 'service' => 'Electricity'],
+            ['operator_name' => 'Adani Power', 'operator_code' => 'AEML', 'service' => 'Electricity'],
+            ['operator_name' => 'New Delhi Municipal Council (NDMC) - Electricity', 'operator_code' => 'NDMC', 'service' => 'Electricity'],
+            ['operator_name' => 'NESCO Odisha', 'operator_code' => 'NESCO', 'service' => 'Electricity'],
+            ['operator_name' => 'SOUTHCO Odisha', 'operator_code' => 'SOUTHCO', 'service' => 'Electricity'],
+            ['operator_name' => 'TP Central Odisha Distribution Limited', 'operator_code' => 'TPCODL', 'service' => 'Electricity'],
+            ['operator_name' => 'Government of Puducherry Electricity Department', 'operator_code' => 'PGPED', 'service' => 'Electricity'],
+            ['operator_name' => 'TP Ajmer Distribution Ltd', 'operator_code' => 'TPADL', 'service' => 'Electricity'],
+            ['operator_name' => 'Sikkim Power Rural', 'operator_code' => 'SPR', 'service' => 'Electricity'],
+            ['operator_name' => 'Sikkim Power Urban', 'operator_code' => 'SPU', 'service' => 'Electricity'],
+            ['operator_name' => 'Kanpur Electricity Supply Company', 'operator_code' => 'KESCO', 'service' => 'Electricity'],
+            ['operator_name' => 'Torrent Power Dahej', 'operator_code' => 'TORRENTDAH', 'service' => 'Electricity'],
+            ['operator_name' => 'Madhyanchal Vidyut Vitran Nigam Limited', 'operator_code' => 'MVVNL', 'service' => 'Electricity'],
+
+            ['operator_name' => 'Mahanagar Gas', 'operator_code' => 'MG', 'service' => 'Gas'],
+            ['operator_name' => 'Adani Gas', 'operator_code' => 'AG', 'service' => 'Gas'],
+            ['operator_name' => 'Gujarat Gas', 'operator_code' => 'GG', 'service' => 'Gas'],
+            ['operator_name' => 'Indraprastha Gas', 'operator_code' => 'IG', 'service' => 'Gas'],
+            ['operator_name' => 'Hindustan Petroleum Corporation Ltd', 'operator_code' => 'HPCLGC', 'service' => 'Gas'],
+
+            ['operator_name' => 'ICICI Prudential Insurance', 'operator_code' => 'ICP', 'service' => 'Insurance'],
+            ['operator_name' => 'Tata AIA Insurance', 'operator_code' => 'TAI', 'service' => 'Insurance'],
+
+            ['operator_name' => 'IMPS', 'operator_code' => 'IMPS', 'service' => 'Money Transfer'],
+
+            ['operator_name' => 'Reliance NetConnect 1X', 'operator_code' => 'RNET', 'service' => 'Data Card'],
+            ['operator_name' => 'Reliance NetConnect 3G', 'operator_code' => 'RNET3', 'service' => 'Data Card'],
+            ['operator_name' => 'Reliance NetConnect+', 'operator_code' => 'RNETP', 'service' => 'Data Card'],
+            ['operator_name' => 'Tata Photon Whiz', 'operator_code' => 'TPW', 'service' => 'Data Card'],
+            ['operator_name' => 'Tata Photon+', 'operator_code' => 'TPP', 'service' => 'Data Card'],
+            ['operator_name' => 'MTS Mblaze', 'operator_code' => 'MTM', 'service' => 'Data Card'],
+            ['operator_name' => 'MTS Mbrowse', 'operator_code' => 'MTBR', 'service' => 'Data Card'],
+
+            ['operator_name' => 'Paul Merchants', 'operator_code' => 'PMF', 'service' => null],
+            ['operator_name' => 'Jammu And Kashmir Bank Fastag', 'operator_code' => 'JKF', 'service' => null],
+            ['operator_name' => 'Kotak Mahindra Bank - Fastag', 'operator_code' => 'KMF', 'service' => null],
+            ['operator_name' => 'Indusind Bank Fastag', 'operator_code' => 'INDF', 'service' => null],
+            ['operator_name' => 'Indian Highways Management Company Ltd Fastag', 'operator_code' => 'IHMCF', 'service' => null],
+            ['operator_name' => 'IDFC First Bank - Fastag', 'operator_code' => 'IFF', 'service' => null],
+            ['operator_name' => 'ICICI Bank Fastag', 'operator_code' => 'ICF', 'service' => null],
+            ['operator_name' => 'HDFC Bank - Fastag', 'operator_code' => 'HDF', 'service' => null],
+            ['operator_name' => 'Equitas Fastag Recharge', 'operator_code' => 'EFF', 'service' => null],
+            ['operator_name' => 'Bank Of Baroda - Fastag', 'operator_code' => 'BBF', 'service' => null],
+            ['operator_name' => 'Axis Bank Fastag', 'operator_code' => 'AXF', 'service' => null],
+            ['operator_name' => 'Federal Bank - Fastag', 'operator_code' => 'FDF', 'service' => null],
+            ['operator_name' => 'Paytm Payments Bank Fastag', 'operator_code' => 'PTF', 'service' => null],
+            ['operator_name' => 'Airtel Payments Bank', 'operator_code' => 'APB', 'service' => null],
+            ['operator_name' => 'IDBI Bank Fastag', 'operator_code' => 'IBF', 'service' => null],
+            ['operator_name' => 'SBI Bank Fastag', 'operator_code' => 'SBF', 'service' => null],
+
+            ['operator_name' => 'Google Play', 'operator_code' => 'GLF', 'service' => null],
+
+            ['operator_name' => 'NSDL EKYC PAN (Instant Pan)', 'operator_code' => 'EKYC', 'service' => null],
+            ['operator_name' => 'NSDL ESIGN PAN (Scan Based with photo and signature)', 'operator_code' => 'ESIGN', 'service' => null],
+            ['operator_name' => 'NSDL EKYC PAN CORRECTION (Instant Pan)', 'operator_code' => 'CEKYC', 'service' => null],
+            ['operator_name' => 'NSDL ESIGN PAN CORRECTION (Scan Based with photo and signature)', 'operator_code' => 'CESIGN', 'service' => null],
+
+            ['operator_name' => 'BSNL Recharge', 'operator_code' => 'BS', 'service' => null],
+            ['operator_name' => 'MTNL - Recharge', 'operator_code' => 'MTR', 'service' => null],
+            ['operator_name' => 'MTNL - TOPUP', 'operator_code' => 'MTT', 'service' => null],
+            ['operator_name' => 'Idea Lapu', 'operator_code' => 'RI', 'service' => null],
+        ];
+
+        foreach ($data as $row) {
+            OperatorCode::create($row);
+        }
+    }
+}
